@@ -72,9 +72,7 @@ vendor/lib64/libskeymaster4device.so
 ## NFC
 system/etc/libnfc-nci.conf:vendor/etc/libnfc-nci.conf
 
-## RIL
-vendor/bin/cass
-vendor/etc/init/cass.rc
+# RIL (Auxiliary)
 vendor/etc/init/init.vendor.rilcommon.rc
 vendor/etc/plmn_delta.bin
 vendor/etc/plmn_delta_attaio.bin
