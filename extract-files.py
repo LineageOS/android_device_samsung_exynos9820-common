@@ -4,6 +4,8 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+import struct
+
 from extract_utils.fixups_blob import (
     blob_fixup,
     blob_fixups_user_type,
@@ -24,6 +26,46 @@ namespace_imports = [
     'hardware/samsung_slsi-linaro/graphics',
 ]
 
+# The Exynos M4 cores lack FEAT_LRCPC, so LDAPR{,H,B} raise SIGILL there.
+# LDAR is a stricter acquire load with identical operands and size, so it
+# is a safe drop-in replacement. Maps LDAPR (mask 0xfffffc00) -> LDAR.
+LDAPR_TO_LDAR = {
+    0xF8BFC000: 0xC8DFFC00,
+    0xB8BFC000: 0x88DFFC00,
+    0x78BFC000: 0x48DFFC00,
+    0x38BFC000: 0x08DFFC00,
+}
+
+def ldapr_to_ldar_impl(ctx, file, file_path: str, *args, **kwargs):
+    with open(file_path, 'rb+') as f:
+        data = bytearray(f.read())
+
+        if data[:4] != b'\x7fELF' or data[4] != 2 or data[5] != 1:
+            raise ValueError(f'{file_path}: not a 64-bit little-endian ELF')
+
+        e_shoff, = struct.unpack_from('<Q', data, 0x28)
+        e_shentsize, e_shnum = struct.unpack_from('<HH', data, 0x3A)
+
+        count = 0
+        for i in range(e_shnum):
+            sh_type, sh_flags, _, sh_offset, sh_size = struct.unpack_from(
+                '<IQQQQ', data, e_shoff + i * e_shentsize + 4
+            )
+            # SHT_PROGBITS (1) with SHF_EXECINSTR (0x4) only
+            if sh_type != 1 or not sh_flags & 0x4:
+                continue
+            for off in range(sh_offset, sh_offset + sh_size - 3, 4):
+                insn, = struct.unpack_from('<I', data, off)
+                new = LDAPR_TO_LDAR.get(insn & 0xFFFFFC00)
+                if new is not None:
+                    struct.pack_into('<I', data, off, new | (insn & 0x3FF))
+                    count += 1
+
+        f.seek(0)
+        f.write(data)
+
+    print(f'ldapr_to_ldar: patched {count} instruction(s) in {file_path}')
+
 def lib_fixup_vendor_suffix(lib: str, partition: str, *args, **kwargs):
     return f'{lib}_{partition}' if partition == 'vendor' else None
 
@@ -41,7 +83,7 @@ blob_fixups: blob_fixups_user_type = {
         .add_needed('libshim_oemcrypto.so')
         .binary_regex_replace(b'fopen', b'kopen'),
     'vendor/lib64/libsec-ril.so': blob_fixup()
-	.sig_replace('80 0E 40 F9 E1 03 16 AA 82 0C 80 52 E3 03 15 AA',
+        .sig_replace('80 0E 40 F9 E1 03 16 AA 82 0C 80 52 E3 03 15 AA',
             '80 0E 40 F9 E1 03 16 AA 82 0C 80 52 08 00 80 D2')
         # SmsRespBuilder::BuildBroadcastSmsResponse() prefixes the cell
         # broadcast PDU with two 16 bit lengths (header and body), which is
@@ -53,7 +95,8 @@ blob_fixups: blob_fixups_user_type = {
         .sig_replace('68 02 45 B9 15 F0 08 91',
             '68 02 45 B9 15 00 09 91')
         .sig_replace('28 01 08 0B 08 11 00 11',
-            '28 01 08 0B 08 01 00 11'),
+            '28 01 08 0B 08 01 00 11')
+        .call(ldapr_to_ldar_impl, need_tmp_dir=False),
     'vendor/lib64/libsensorlistener.so': blob_fixup()
         .add_needed('libshim_sensorndkbridge.so'),
     (
@@ -70,6 +113,16 @@ blob_fixups: blob_fixups_user_type = {
     ): blob_fixup()
         .add_needed('libutils-v32.so')
         .binary_regex_replace(b'_ZN7android6Thread3runEPKcim', b'_ZN7utils326Thread3runEPKcim'),
+    (
+        'vendor/lib64/libril_sem.so',
+        'vendor/lib64/libsemnativecarrierfeature.so',
+        'vendor/lib64/vendor.samsung.hardware.radio.bridge-V1-ndk.so',
+        'vendor/lib64/vendor.samsung.hardware.radio.sim-V1-ndk.so',
+        'vendor/lib64/vendor.samsung.hardware.radio.channel-V1-ndk.so',
+        'vendor/lib64/vendor.samsung.hardware.radio.messaging-V1-ndk.so',
+        'vendor/lib64/vendor.samsung.hardware.radio.data-V1-ndk.so',
+    ): blob_fixup()
+        .call(ldapr_to_ldar_impl, need_tmp_dir=False),
 }  # fmt: skip
 
 module = ExtractUtilsModule(
