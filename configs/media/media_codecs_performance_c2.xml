@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2016 The Android Open Source Project
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+
+<MediaCodecs>
+    <Encoders>
+        <MediaCodec name="c2.exynos.h263.encoder" type="video/3gpp" update="true">
+            <!-- measured 90%:248-496 med:249 N=2 FLAKY(124 - 996) -->
+            <Limit name="measured-frame-rate-176x144" range="247-498" /> <!-- v90%=1.4 -->
+            <!-- measured 90%:188-289 med:188 N=2 FLAKY(72 - 754) -->
+            <Limit name="measured-frame-rate-352x288" range="144-377" /> <!-- v90%=1.2 -->
+            <!-- measured 90%:96-97 med:96 N=2 FLAKY(24 - 386) -->
+            <Limit name="measured-frame-rate-704x576" range="48-193" /> <!-- v90%=1.0 -->
+        </MediaCodec>
+        <MediaCodec name="c2.exynos.h264.encoder" type="video/avc" update="true">
+            <!-- measured 90%:203-218 med:212 N=4 FLAKY(54 - 814) -->
+            <Limit name="measured-frame-rate-320x240" range="108-407" /> <!-- v90%=1.0 -->
+            <!-- measured 90%:146-303 med:151 N=4 -->
+            <Limit name="measured-frame-rate-720x480" range="150-294" /> <!-- v90%=1.4 -->
+            <!-- measured 90%:101-108 med:107 N=4 FLAKY(27 - 408) -->
+            <Limit name="measured-frame-rate-1280x720" range="53-204" /> <!-- v90%=1.0 -->
+            <!-- measured 90%:56-71 med:67 N=4 FLAKY(18 - 228) -->
+            <Limit name="measured-frame-rate-1920x1080" range="35-114" /> <!-- v90%=1.1 -->
+        </MediaCodec>
+        <MediaCodec name="c2.exynos.hevc.encoder" type="video/hevc" update="true">
+            <!-- measured 90%:209-468 med:214 N=4 -->
+            <Limit name="measured-frame-rate-320x240" range="213-420" /> <!-- v90%=1.5 -->
+            <!-- measured 90%:142-296 med:268 N=4 -->
+            <Limit name="measured-frame-rate-720x480" range="147-286" /> <!-- v90%=1.4 -->
+            <!-- measured 90%:100-114 med:107 N=4 FLAKY(28 - 404) -->
+            <Limit name="measured-frame-rate-1280x720" range="56-202" /> <!-- v90%=1.1 -->
+            <!-- measured 90%:56-72 med:60 N=4 FLAKY(18 - 226) -->
+            <Limit name="measured-frame-rate-1920x1080" range="35-113" /> <!-- v90%=1.1 -->
+            <!-- measured 90%:20-23 med:22 N=4 FLAKY(6 - 84) -->
+            <Limit name="measured-frame-rate-3840x2160" range="11-42" /> <!-- v90%=1.0 -->
+        </MediaCodec>
+        <MediaCodec name="c2.exynos.mpeg4.encoder" type="video/mp4v-es" update="true">
+            <!-- measured 90%:228-496 med:229 N=2 FLAKY(114 - 916) -->
+            <Limit name="measured-frame-rate-176x144" range="228-458" /> <!-- v90%=1.5 -->
+            <!-- measured 90%:201-437 med:201 N=2 FLAKY(101 - 806) -->
+            <Limit name="measured-frame-rate-352x288" range="201-403" /> <!-- v90%=1.5 -->
+            <!-- measured 90%:166-297 med:167 N=2 FLAKY(74 - 668) -->
+            <Limit name="measured-frame-rate-640x480" range="148-334" /> <!-- v90%=1.3 -->
+        </MediaCodec>
+        <MediaCodec name="c2.exynos.vp8.encoder" type="video/x-vnd.on2.vp8" update="true">
+            <!-- measured 90%:216-223 med:217 N=2 FLAKY(56 - 868) -->
+            <Limit name="measured-frame-rate-320x180" range="111-434" /> <!-- v90%=1.0 -->
+            <!-- measured 90%:164-318 med:165 N=2 FLAKY(79 - 660) -->
+            <Limit name="measured-frame-rate-640x360" range="158-330" /> <!-- v90%=1.4 -->
+            <!-- measured 90%:95-105 med:95 N=2 FLAKY(26 - 382) -->
+            <Limit name="measured-frame-rate-1280x720" range="52-191" /> <!-- v90%=1.0 -->
+            <!-- measured 90%:57-60 med:57 N=2 FLAKY(15 - 230) -->
+            <Limit name="measured-frame-rate-1920x1080" range="29-115" /> <!-- v90%=1.0 -->
+        </MediaCodec>
+        <MediaCodec name="c2.exynos.vp9.encoder" type="video/x-vnd.on2.vp9" update="true">
+            <!-- measured 90%:209-228 med:209 N=2 FLAKY(57 - 838) -->
+            <Limit name="measured-frame-rate-320x180" range="113-419" /> <!-- v90%=1.0 -->
+            <!-- measured 90%:321-354 med:321 N=2 FLAKY(88 - 1286) -->
+            <Limit name="measured-frame-rate-640x360" range="176-643" /> <!-- v90%=1.0 -->
+            <!-- measured 90%:102-105 med:102 N=2 FLAKY(26 - 410) -->
+            <Limit name="measured-frame-rate-1280x720" range="52-205" /> <!-- v90%=1.0 -->
+            <!-- measured 90%:58-64 med:59 N=2 FLAKY(16 - 236) -->
+            <Limit name="measured-frame-rate-1920x1080" range="31-118" /> <!-- v90%=1.0 -->
+            <!-- measured 90%:19-20 med:20 N=2 FLAKY(5 - 80) -->
+            <Limit name="measured-frame-rate-3840x2160" range="9-40" /> <!-- v90%=1.0 -->
+        </MediaCodec>
+    </Encoders>
+    <Decoders>
+        <MediaCodec name="c2.exynos.h263.decoder" type="video/3gpp" update="true">
+            <!-- measured 90%:372-376 med:372 N=2 FLAKY(94 - 1490) -->
+            <Limit name="measured-frame-rate-176x144" range="187-745" /> <!-- v90%=1.0 -->
+            <!-- measured 90%:352-362 med:353 N=2 FLAKY(90 - 1412) -->
+            <Limit name="measured-frame-rate-352x288" range="180-706" /> <!-- v90%=1.0 -->
+        </MediaCodec>
+        <MediaCodec name="c2.exynos.h264.decoder" type="video/avc" update="true">
+            <!-- measured 90%:375-378 med:376 N=2 FLAKY(94 - 1504) -->
+            <Limit name="measured-frame-rate-320x240" range="188-752" /> <!-- v90%=1.0 -->
+            <!-- measured 90%:400-429 med:400 N=2 FLAKY(107 - 1602) -->
+            <Limit name="measured-frame-rate-720x480" range="214-801" /> <!-- v90%=1.0 -->
+            <!-- measured 90%:479-607 med:480 N=2 FLAKY(152 - 1920) -->
+            <Limit name="measured-frame-rate-1280x720" range="303-960" /> <!-- v90%=1.1 -->
+            <!-- measured 90%:427-435 med:427 N=2 FLAKY(109 - 1710) -->
+            <Limit name="measured-frame-rate-1920x1088" range="217-855" /> <!-- v90%=1.0 -->
+        </MediaCodec>
+        <MediaCodec name="c2.exynos.hevc.decoder" type="video/hevc" update="true">
+            <!-- measured 90%:370-390 med:371 N=2 FLAKY(97 - 1484) -->
+            <Limit name="measured-frame-rate-352x288" range="194-742" /> <!-- v90%=1.0 -->
+            <!-- measured 90%:411-432 med:412 N=2 FLAKY(108 - 1648) -->
+            <Limit name="measured-frame-rate-640x360" range="215-824" /> <!-- v90%=1.0 -->
+            <!-- measured 90%:404-407 med:405 N=2 FLAKY(102 - 1620) -->
+            <Limit name="measured-frame-rate-720x480" range="203-810" /> <!-- v90%=1.0 -->
+            <!-- measured 90%:435-554 med:435 N=2 FLAKY(138 - 1742) -->
+            <Limit name="measured-frame-rate-1280x720" range="276-871" /> <!-- v90%=1.1 -->
+            <!-- measured 90%:524-533 med:525 N=2 FLAKY(133 - 2100) -->
+            <Limit name="measured-frame-rate-1920x1080" range="266-1050" /> <!-- v90%=1.0 -->
+            <!-- measured 90%:154-160 med:155 N=2 FLAKY(40 - 620) -->
+            <Limit name="measured-frame-rate-3840x2160" range="79-310" /> <!-- v90%=1.0 -->
+        </MediaCodec>
+        <MediaCodec name="c2.exynos.mpeg4.decoder" type="video/mp4v-es" update="true">
+            <!-- measured 90%:360-409 med:361 N=2 FLAKY(102 - 1444) -->
+            <Limit name="measured-frame-rate-176x144" range="204-722" /> <!-- v90%=1.1 -->
+            <!-- measured 90%:326-349 med:326 N=2 FLAKY(87 - 1306) -->
+            <Limit name="measured-frame-rate-480x360" range="174-653" /> <!-- v90%=1.0 -->
+        </MediaCodec>
+        <MediaCodec name="c2.exynos.vp8.decoder" type="video/x-vnd.on2.vp8" update="true">
+            <!-- measured 90%:364-367 med:365 N=2 FLAKY(92 - 1460) -->
+            <Limit name="measured-frame-rate-320x180" range="183-730" /> <!-- v90%=1.0 -->
+            <!-- measured 90%:403-407 med:404 N=2 FLAKY(102 - 1616) -->
+            <Limit name="measured-frame-rate-640x360" range="203-808" /> <!-- v90%=1.0 -->
+            <!-- measured 90%:525-595 med:526 N=2 FLAKY(149 - 2104) -->
+            <Limit name="measured-frame-rate-1280x720" range="297-1052" /> <!-- v90%=1.1 -->
+            <!-- measured 90%:379-386 med:380 N=2 FLAKY(96 - 1520) -->
+            <Limit name="measured-frame-rate-1920x1080" range="192-760" /> <!-- v90%=1.0 -->
+        </MediaCodec>
+        <MediaCodec name="c2.exynos.vp9.decoder" type="video/x-vnd.on2.vp9" update="true">
+            <!-- measured 90%:306-327 med:307 N=2 FLAKY(82 - 1228) -->
+            <Limit name="measured-frame-rate-320x180" range="163-614" /> <!-- v90%=1.0 -->
+            <!-- measured 90%:358-361 med:359 N=2 FLAKY(90 - 1436) -->
+            <Limit name="measured-frame-rate-640x360" range="180-718" /> <!-- v90%=1.0 -->
+            <!-- measured 90%:484-554 med:485 N=2 FLAKY(138 - 1940) -->
+            <Limit name="measured-frame-rate-1280x720" range="276-970" /> <!-- v90%=1.1 -->
+            <!-- measured 90%:407-413 med:408 N=2 FLAKY(103 - 1632) -->
+            <Limit name="measured-frame-rate-1920x1080" range="206-816" /> <!-- v90%=1.0 -->
+            <!-- measured 90%:110-111 med:110 N=2 FLAKY(28 - 442) -->
+            <Limit name="measured-frame-rate-3840x2160" range="55-221" /> <!-- v90%=1.0 -->
+        </MediaCodec>
+    </Decoders>
+</MediaCodecs>
