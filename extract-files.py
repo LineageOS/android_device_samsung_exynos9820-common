@@ -82,7 +82,7 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/lib/liboemcrypto.so': blob_fixup()
         .add_needed('libshim_oemcrypto.so')
         .binary_regex_replace(b'fopen', b'kopen'),
-    'vendor/lib64/libsec-ril.so': blob_fixup()
+    'vendor/lib64/libsec-ril-impl.so': blob_fixup()
         .sig_replace('80 0E 40 F9 E1 03 16 AA 82 0C 80 52 E3 03 15 AA',
             '80 0E 40 F9 E1 03 16 AA 82 0C 80 52 08 00 80 D2')
         # SmsRespBuilder::BuildBroadcastSmsResponse() prefixes the cell
@@ -96,6 +96,7 @@ blob_fixups: blob_fixups_user_type = {
             '68 02 45 B9 15 00 09 91')
         .sig_replace('28 01 08 0B 08 11 00 11',
             '28 01 08 0B 08 01 00 11')
+        .replace_needed('libril_sem.so', 'libril-samsung.so')
         .call(ldapr_to_ldar_impl, need_tmp_dir=False),
     'vendor/lib64/libsensorlistener.so': blob_fixup()
         .add_needed('libshim_sensorndkbridge.so'),
@@ -114,13 +115,8 @@ blob_fixups: blob_fixups_user_type = {
         .add_needed('libutils-v32.so')
         .binary_regex_replace(b'_ZN7android6Thread3runEPKcim', b'_ZN7utils326Thread3runEPKcim'),
     (
-        'vendor/lib64/libril_sem.so',
         'vendor/lib64/libsemnativecarrierfeature.so',
-        'vendor/lib64/vendor.samsung.hardware.radio.bridge-V1-ndk.so',
-        'vendor/lib64/vendor.samsung.hardware.radio.sim-V1-ndk.so',
         'vendor/lib64/vendor.samsung.hardware.radio.channel-V1-ndk.so',
-        'vendor/lib64/vendor.samsung.hardware.radio.messaging-V1-ndk.so',
-        'vendor/lib64/vendor.samsung.hardware.radio.data-V1-ndk.so',
     ): blob_fixup()
         .call(ldapr_to_ldar_impl, need_tmp_dir=False),
 }  # fmt: skip

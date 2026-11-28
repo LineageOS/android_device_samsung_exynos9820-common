@@ -4,6 +4,9 @@ vendor.bluetooth_fw_ver        u:object_r:vendor_bluetooth_prop:s0
 # Camera
 persist.vendor.sys.camera.     u:object_r:vendor_camera_prop:s0
 
+# CS call state
+vendor.calls.state             u:object_r:vendor_cs_call_state_prop:s0 exact string
+
 # HWC
 vendor.hwc.                    u:object_r:vendor_hwc_prop:s0
 
