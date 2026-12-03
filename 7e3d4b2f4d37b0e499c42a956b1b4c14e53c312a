@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c65ab799_43feba39",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 37705
+      },
+      "writtenOn": "2026-12-03T21:04:36Z",
+      "side": 1,
+      "message": "Setting the foundation for OSS radio HALs.",
+      "revId": "7e3d4b2f4d37b0e499c42a956b1b4c14e53c312a",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
