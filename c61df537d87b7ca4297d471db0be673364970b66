@@ -16,6 +16,24 @@
       "message": "I haven\u0027t tested this flag on any device trees yet. I\u0027ll test on beyond0lte and beyondx some point soon.",
       "revId": "c61df537d87b7ca4297d471db0be673364970b66",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "064f84ec_c1782838",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 37705
+      },
+      "writtenOn": "2026-12-03T21:20:35Z",
+      "side": 1,
+      "message": "Unresolved comment to flag this more visibly",
+      "parentUuid": "71f360bd_072ef6e3",
+      "revId": "c61df537d87b7ca4297d471db0be673364970b66",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
