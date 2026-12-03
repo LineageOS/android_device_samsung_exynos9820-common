@@ -22,6 +22,30 @@
       },
       "revId": "7c32b7b82ddf4330d233f9cb40b4f1205965cdb1",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4350341c_79ad712b",
+        "filename": "proprietary-files.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 89,
+      "author": {
+        "id": 37705
+      },
+      "writtenOn": "2026-12-03T21:19:03Z",
+      "side": 1,
+      "message": "They\u0027re not present in A55x, but still required to bring the radio stack up. I did try omitting them.",
+      "parentUuid": "6ed4c2f3_678bb750",
+      "range": {
+        "startLine": 85,
+        "startChar": 0,
+        "endLine": 89,
+        "endChar": 81
+      },
+      "revId": "7c32b7b82ddf4330d233f9cb40b4f1205965cdb1",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
