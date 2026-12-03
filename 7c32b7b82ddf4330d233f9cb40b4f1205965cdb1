@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6ed4c2f3_678bb750",
+        "filename": "proprietary-files.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 89,
+      "author": {
+        "id": 36705
+      },
+      "writtenOn": "2026-12-03T21:13:37Z",
+      "side": 1,
+      "message": "Any reason for not updating those?",
+      "range": {
+        "startLine": 85,
+        "startChar": 0,
+        "endLine": 89,
+        "endChar": 81
+      },
+      "revId": "7c32b7b82ddf4330d233f9cb40b4f1205965cdb1",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
