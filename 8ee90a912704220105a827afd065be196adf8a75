@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "27bbf9f7_1d502cb3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 37705
+      },
+      "writtenOn": "2026-12-04T20:55:42Z",
+      "side": 1,
+      "message": "Removed from chain, OSS RIL doesn\u0027t work with this patch.",
+      "revId": "8ee90a912704220105a827afd065be196adf8a75",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
