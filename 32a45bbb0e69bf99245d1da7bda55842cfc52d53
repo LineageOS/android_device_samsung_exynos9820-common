@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0cad8ce9_c75b1b3e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 37705
+      },
+      "writtenOn": "2026-12-04T20:57:52Z",
+      "side": 1,
+      "message": "Accidentally removed libril_sem from proprietary-files list.",
+      "revId": "32a45bbb0e69bf99245d1da7bda55842cfc52d53",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
