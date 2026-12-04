@@ -46,6 +46,30 @@
       },
       "revId": "7c32b7b82ddf4330d233f9cb40b4f1205965cdb1",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "aa8f8ed8_a497268b",
+        "filename": "proprietary-files.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 89,
+      "author": {
+        "id": 37184
+      },
+      "writtenOn": "2026-12-04T05:25:36Z",
+      "side": 1,
+      "message": "They are present in lib64 can you not use them?",
+      "parentUuid": "4350341c_79ad712b",
+      "range": {
+        "startLine": 85,
+        "startChar": 0,
+        "endLine": 89,
+        "endChar": 81
+      },
+      "revId": "7c32b7b82ddf4330d233f9cb40b4f1205965cdb1",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
