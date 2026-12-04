@@ -94,6 +94,30 @@
       },
       "revId": "7c32b7b82ddf4330d233f9cb40b4f1205965cdb1",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "82b516d5_de976654",
+        "filename": "proprietary-files.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 89,
+      "author": {
+        "id": 37705
+      },
+      "writtenOn": "2026-12-04T15:21:04Z",
+      "side": 1,
+      "message": "For what it\u0027s worth, I didn\u0027t rigourously test removing the 32 bit libraries themselves, since this commit is intended as a stepping stone to OSS radio (see up the chain). All the A54x stuff does get removed there and audio does seem to still work over calls, but other things are broken (messaging...).\n\nThe one thing I know for sure is required here because it was causing the radio stack to not come up after removing A54x blobs is the .rc file.\n\nIf I end up falling back to this stack with the SMSC shim if I can\u0027t get the OSS hal fully working today, I\u0027ll definitely go through everything and make sure only what is strictly required is used.",
+      "parentUuid": "d21c2b23_5eca8090",
+      "range": {
+        "startLine": 85,
+        "startChar": 0,
+        "endLine": 89,
+        "endChar": 81
+      },
+      "revId": "7c32b7b82ddf4330d233f9cb40b4f1205965cdb1",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
