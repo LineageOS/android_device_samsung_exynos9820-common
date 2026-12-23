@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9c657bf9_fbd2a117",
+        "filename": "proprietary-files.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 32712
+      },
+      "writtenOn": "2026-12-23T11:36:49Z",
+      "side": 1,
+      "message": "Keep the format aligned.\n```suggestion\n## RIL (Auxiliary)\n```",
+      "revId": "1c0fa1b3a2b24d99335c00ae0baced9e8868c85e",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
