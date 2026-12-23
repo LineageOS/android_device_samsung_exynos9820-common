@@ -118,6 +118,30 @@
       },
       "revId": "7c32b7b82ddf4330d233f9cb40b4f1205965cdb1",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2a76da03_fdbf0c0e",
+        "filename": "proprietary-files.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 89,
+      "author": {
+        "id": 32712
+      },
+      "writtenOn": "2026-12-23T11:32:56Z",
+      "side": 1,
+      "message": "Imo every commit should be properly completed even if in this case it is a stepping stone. I\u0027ve dump A556EXXSABYI2 and can confirm it is possible to fully switch RIL to it:\n\n1. rild service definition is moved from `vendor.samsung.rilchip.slsi.rc` to `vendor.samsung.rild.rc`.\n\n2. `vendor.samsung.hardware.radio.exclude.slsi.xml` is the same file there, can keep it as it.\n\n3. 32bit libs can be dropped.\n\n4. Messaging issue for non-IMS is probably due to missing the updated patch in `extract-files.py`, see the original commit from ExtremeXT. For with IMS we would need the SMSC shim, but since we will only introduce generic IMS together in the chain, I think it\u0027s ok to directly switch to OSS RIL which will handle it.",
+      "parentUuid": "82b516d5_de976654",
+      "range": {
+        "startLine": 85,
+        "startChar": 0,
+        "endLine": 89,
+        "endChar": 81
+      },
+      "revId": "7c32b7b82ddf4330d233f9cb40b4f1205965cdb1",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
