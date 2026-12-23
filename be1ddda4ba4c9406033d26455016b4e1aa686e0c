@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bd8b47c3_de8c2f48",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 32712
+      },
+      "writtenOn": "2026-12-23T11:23:59Z",
+      "side": 1,
+      "message": "Would be cleaner to add the namespace here instead of a separate commit.",
+      "revId": "be1ddda4ba4c9406033d26455016b4e1aa686e0c",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
