@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d63692b0_75141866",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 32712
+      },
+      "writtenOn": "2026-12-23T11:08:11Z",
+      "side": 1,
+      "message": "Would be cleaner to add the lineage.dependencies here instead of a separate commit though.",
+      "revId": "364a35df10a581324d8f0a5df5e2f2937adcce30",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
