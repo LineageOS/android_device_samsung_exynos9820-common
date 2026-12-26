@@ -51,6 +51,24 @@
       "message": "Tested the BSP camera HAL chain on d1x, works fine.\nDo we need to keep the comments in these Makefiles though?",
       "revId": "c61df537d87b7ca4297d471db0be673364970b66",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "59a09005_e0844d9b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 37705
+      },
+      "writtenOn": "2026-12-26T17:25:36Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "064f84ec_c1782838",
+      "revId": "c61df537d87b7ca4297d471db0be673364970b66",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
