@@ -16,6 +16,24 @@
       "message": "Keep the format aligned\n```suggestion\n## RIL - from a55x - A556EXXSABYI2\n```",
       "revId": "c7c7ad07fe398ce83aa83cd32e68073e4295e9dc",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9722ed01_c1bf3456",
+        "filename": "proprietary-files.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 91,
+      "author": {
+        "id": 37705
+      },
+      "writtenOn": "2026-12-26T17:24:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "452b37b9_df5086b4",
+      "revId": "c7c7ad07fe398ce83aa83cd32e68073e4295e9dc",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
