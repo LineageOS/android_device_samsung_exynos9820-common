@@ -16,6 +16,24 @@
       "message": "Afaik this is for QCOM\u0027s audio HAL. We don\u0027t need it.",
       "revId": "02c8548cfdd626394205895b1806f8e001331623",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "12b0ce7b_5c0cc296",
+        "filename": "sepolicy/vendor/property_contexts",
+        "patchSetId": 3
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 37705
+      },
+      "writtenOn": "2026-12-26T17:23:24Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9399f9c2_4c50b493",
+      "revId": "02c8548cfdd626394205895b1806f8e001331623",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
